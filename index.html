@@ -201,6 +201,13 @@ dialog .cta{margin:10px 3px 14px;min-width:158px}
  #collection [role=button]{width:calc((100% - 15px)/4)}
  #collection canvas{width:auto;margin:0 auto 2px;max-height:clamp(40px,calc(31dvh - 133px),98px);max-width:100%}
 }
+@media(max-height:720px) and (orientation:portrait){
+ #dock{gap:3px;padding-block:8px max(6px,env(safe-area-inset-bottom))}
+ #panel{row-gap:7px}
+ #rings button{height:40px}
+ #hint{font-size:clamp(12px,3.3vw,14px);line-height:1.24;min-height:2.48em}
+ #power{min-height:45px}
+}
 @media(max-height:675px) and (orientation:portrait){
  #gallery{padding-block:12px 8px}#gallery h2{margin-bottom:5px;font-size:20px}
  #gallery #moveTip{margin:3px 0;font-size:12px;min-height:2.9em}
@@ -499,7 +506,7 @@ dialog .cta{margin:10px 3px 14px;min-width:158px}
 #bootHelp button{border:2px solid #fff1b0;text-decoration:none;background:#b94220;box-shadow:0 3px 0 #5d2a18}
 @media(max-height:490px){#bootCard img{width:112px}#bootCard h1{font-size:23px;margin:3px auto 10px}#bootCard{padding:10px 5px}}
 </style>
-<link rel="preload" href="assets/game.a7097d2a661b.js" as="script">
+<link rel="preload" href="assets/game.2e507a2019bb.js" as="script">
 </head>
 <body>
 <section id="catBoot" aria-label="猫猫套圈加载中">
@@ -708,6 +715,6 @@ dialog .cta{margin:10px 3px 14px;min-width:158px}
 <img id="hops" hidden alt="" decoding="sync" data-w="768" data-h="1536" data-src="assets/hops.f5720db3541d.webp">
 <img id="poses" hidden alt="" decoding="sync" data-w="1470" data-h="3906" data-src="assets/poses.db5f28f3cc32.webp">
 <img id="wildlife" hidden alt="" decoding="sync" data-w="2160" data-h="1507" src="assets/wildlife.f22236ad9e2b.webp">
-<script src="assets/game.a7097d2a661b.js" onerror="CatBoot.failed()"></script>
+<script src="assets/game.2e507a2019bb.js" onerror="CatBoot.failed()"></script>
 </body>
 </html>
